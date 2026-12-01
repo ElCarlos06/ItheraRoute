@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/mapcanvas.tsx","./src/engine/heuristics.ts","./src/engine/priorityqueue.ts","./src/engine/scenarios.ts","./src/engine/searchalgorithms.ts","./src/engine/types.ts","./scripts/runbenchmarks.ts"],"version":"5.9.3"}

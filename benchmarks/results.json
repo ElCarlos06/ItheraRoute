@@ -1,0 +1,2127 @@
+{
+  "generatedAt": "2026-11-27T06:13:55.842Z",
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115
+  ],
+  "maxExpansions": 60000,
+  "baselineResults": {
+    "easy_north": [
+      {
+        "algorithm": "bfs",
+        "found": true,
+        "optimalPath": [
+          "buggys_beachhead",
+          "friendship_villa",
+          "north_islet"
+        ],
+        "searchTimeMs": 3.101,
+        "totalChests": 75,
+        "totalTimeUsed": 82,
+        "opportunityCost": 83.46,
+        "pathLength": 3,
+        "nodesExpanded": 8,
+        "nodesGenerated": 8,
+        "nodesPruned": 8,
+        "maxFrontierSize": 5,
+        "effectiveBranchingFactor": 2.372,
+        "avgBranchingFactor": 1,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "dfs",
+        "found": true,
+        "optimalPath": [
+          "buggys_beachhead",
+          "friendship_villa",
+          "north_islet"
+        ],
+        "searchTimeMs": 0.571,
+        "totalChests": 75,
+        "totalTimeUsed": 82,
+        "opportunityCost": 83.46,
+        "pathLength": 3,
+        "nodesExpanded": 8,
+        "nodesGenerated": 8,
+        "nodesPruned": 8,
+        "maxFrontierSize": 5,
+        "effectiveBranchingFactor": 2.372,
+        "avgBranchingFactor": 1,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "ucs",
+        "found": true,
+        "optimalPath": [
+          "buggys_beachhead",
+          "friendship_villa",
+          "north_islet"
+        ],
+        "searchTimeMs": 1.423,
+        "totalChests": 75,
+        "totalTimeUsed": 82,
+        "opportunityCost": 83.46,
+        "pathLength": 3,
+        "nodesExpanded": 8,
+        "nodesGenerated": 16,
+        "nodesPruned": 8,
+        "maxFrontierSize": 8,
+        "effectiveBranchingFactor": 2.372,
+        "avgBranchingFactor": 2,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "greedy",
+        "found": true,
+        "optimalPath": [
+          "buggys_beachhead",
+          "cursed_cavern"
+        ],
+        "searchTimeMs": 1.484,
+        "totalChests": 62,
+        "totalTimeUsed": 72,
+        "opportunityCost": 96.46,
+        "pathLength": 2,
+        "nodesExpanded": 2,
+        "nodesGenerated": 6,
+        "nodesPruned": 2,
+        "maxFrontierSize": 5,
+        "effectiveBranchingFactor": 2,
+        "avgBranchingFactor": 3,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "astar",
+        "found": true,
+        "optimalPath": [
+          "buggys_beachhead",
+          "friendship_villa",
+          "north_islet"
+        ],
+        "searchTimeMs": 1.459,
+        "totalChests": 75,
+        "totalTimeUsed": 82,
+        "opportunityCost": 83.46,
+        "pathLength": 3,
+        "nodesExpanded": 3,
+        "nodesGenerated": 10,
+        "nodesPruned": 1,
+        "maxFrontierSize": 7,
+        "effectiveBranchingFactor": 1.303,
+        "avgBranchingFactor": 3.333,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "pirate_astar",
+        "found": true,
+        "optimalPath": [
+          "buggys_beachhead",
+          "friendship_villa",
+          "north_islet"
+        ],
+        "searchTimeMs": 0.351,
+        "totalChests": 75,
+        "totalTimeUsed": 82,
+        "opportunityCost": 83.46,
+        "pathLength": 3,
+        "nodesExpanded": 3,
+        "nodesGenerated": 10,
+        "nodesPruned": 1,
+        "maxFrontierSize": 7,
+        "effectiveBranchingFactor": 1.303,
+        "avgBranchingFactor": 3.333,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      }
+    ],
+    "medium_coast": [
+      {
+        "algorithm": "bfs",
+        "found": true,
+        "optimalPath": [
+          "lantern_landing",
+          "buggys_beachhead",
+          "friendship_villa"
+        ],
+        "searchTimeMs": 0.908,
+        "totalChests": 109,
+        "totalTimeUsed": 108,
+        "opportunityCost": 116.18,
+        "pathLength": 3,
+        "nodesExpanded": 36,
+        "nodesGenerated": 36,
+        "nodesPruned": 81,
+        "maxFrontierSize": 19,
+        "effectiveBranchingFactor": 5.521,
+        "avgBranchingFactor": 1,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "dfs",
+        "found": true,
+        "optimalPath": [
+          "lantern_landing",
+          "buggys_beachhead",
+          "friendship_villa"
+        ],
+        "searchTimeMs": 0.638,
+        "totalChests": 109,
+        "totalTimeUsed": 108,
+        "opportunityCost": 116.18,
+        "pathLength": 3,
+        "nodesExpanded": 38,
+        "nodesGenerated": 38,
+        "nodesPruned": 86,
+        "maxFrontierSize": 9,
+        "effectiveBranchingFactor": 5.685,
+        "avgBranchingFactor": 1,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "ucs",
+        "found": true,
+        "optimalPath": [
+          "lantern_landing",
+          "buggys_beachhead",
+          "friendship_villa"
+        ],
+        "searchTimeMs": 4.307,
+        "totalChests": 109,
+        "totalTimeUsed": 108,
+        "opportunityCost": 116.18,
+        "pathLength": 3,
+        "nodesExpanded": 32,
+        "nodesGenerated": 68,
+        "nodesPruned": 67,
+        "maxFrontierSize": 36,
+        "effectiveBranchingFactor": 5.179,
+        "avgBranchingFactor": 2.125,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "greedy",
+        "found": true,
+        "optimalPath": [
+          "lantern_landing",
+          "cursed_cavern",
+          "buggys_beachhead"
+        ],
+        "searchTimeMs": 0.571,
+        "totalChests": 102,
+        "totalTimeUsed": 121,
+        "opportunityCost": 123.18,
+        "pathLength": 3,
+        "nodesExpanded": 3,
+        "nodesGenerated": 11,
+        "nodesPruned": 4,
+        "maxFrontierSize": 9,
+        "effectiveBranchingFactor": 1.303,
+        "avgBranchingFactor": 3.667,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "astar",
+        "found": true,
+        "optimalPath": [
+          "lantern_landing",
+          "buggys_beachhead",
+          "friendship_villa"
+        ],
+        "searchTimeMs": 0.459,
+        "totalChests": 109,
+        "totalTimeUsed": 108,
+        "opportunityCost": 116.18,
+        "pathLength": 3,
+        "nodesExpanded": 9,
+        "nodesGenerated": 40,
+        "nodesPruned": 3,
+        "maxFrontierSize": 31,
+        "effectiveBranchingFactor": 2.541,
+        "avgBranchingFactor": 4.444,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "pirate_astar",
+        "found": true,
+        "optimalPath": [
+          "lantern_landing",
+          "buggys_beachhead",
+          "friendship_villa"
+        ],
+        "searchTimeMs": 0.73,
+        "totalChests": 109,
+        "totalTimeUsed": 108,
+        "opportunityCost": 116.18,
+        "pathLength": 3,
+        "nodesExpanded": 9,
+        "nodesGenerated": 40,
+        "nodesPruned": 3,
+        "maxFrontierSize": 31,
+        "effectiveBranchingFactor": 2.541,
+        "avgBranchingFactor": 4.444,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      }
+    ],
+    "hard_full_island": [
+      {
+        "algorithm": "bfs",
+        "found": true,
+        "optimalPath": [
+          "loguetown",
+          "purple_oasis",
+          "lantern_landing",
+          "buggys_beachhead",
+          "friendship_villa"
+        ],
+        "searchTimeMs": 1.096,
+        "totalChests": 140,
+        "totalTimeUsed": 159,
+        "opportunityCost": 135.22,
+        "pathLength": 5,
+        "nodesExpanded": 104,
+        "nodesGenerated": 104,
+        "nodesPruned": 243,
+        "maxFrontierSize": 60,
+        "effectiveBranchingFactor": 2.881,
+        "avgBranchingFactor": 1,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "dfs",
+        "found": true,
+        "optimalPath": [
+          "loguetown",
+          "purple_oasis",
+          "lantern_landing",
+          "buggys_beachhead",
+          "friendship_villa"
+        ],
+        "searchTimeMs": 4.079,
+        "totalChests": 140,
+        "totalTimeUsed": 159,
+        "opportunityCost": 135.22,
+        "pathLength": 5,
+        "nodesExpanded": 108,
+        "nodesGenerated": 108,
+        "nodesPruned": 258,
+        "maxFrontierSize": 10,
+        "effectiveBranchingFactor": 2.912,
+        "avgBranchingFactor": 1,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "ucs",
+        "found": true,
+        "optimalPath": [
+          "loguetown",
+          "purple_oasis",
+          "lantern_landing",
+          "buggys_beachhead",
+          "friendship_villa"
+        ],
+        "searchTimeMs": 4.889,
+        "totalChests": 140,
+        "totalTimeUsed": 159,
+        "opportunityCost": 135.22,
+        "pathLength": 5,
+        "nodesExpanded": 47,
+        "nodesGenerated": 147,
+        "nodesPruned": 67,
+        "maxFrontierSize": 99,
+        "effectiveBranchingFactor": 2.289,
+        "avgBranchingFactor": 3.128,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "greedy",
+        "found": true,
+        "optimalPath": [
+          "loguetown",
+          "cursed_cavern",
+          "buggys_beachhead",
+          "friendship_villa"
+        ],
+        "searchTimeMs": 5.128,
+        "totalChests": 113,
+        "totalTimeUsed": 153,
+        "opportunityCost": 162.22,
+        "pathLength": 4,
+        "nodesExpanded": 4,
+        "nodesGenerated": 17,
+        "nodesPruned": 2,
+        "maxFrontierSize": 14,
+        "effectiveBranchingFactor": 1.151,
+        "avgBranchingFactor": 4.25,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "astar",
+        "found": true,
+        "optimalPath": [
+          "loguetown",
+          "purple_oasis",
+          "lantern_landing",
+          "buggys_beachhead",
+          "friendship_villa"
+        ],
+        "searchTimeMs": 4.108,
+        "totalChests": 140,
+        "totalTimeUsed": 159,
+        "opportunityCost": 135.22,
+        "pathLength": 5,
+        "nodesExpanded": 26,
+        "nodesGenerated": 106,
+        "nodesPruned": 17,
+        "maxFrontierSize": 80,
+        "effectiveBranchingFactor": 1.914,
+        "avgBranchingFactor": 4.077,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "pirate_astar",
+        "found": true,
+        "optimalPath": [
+          "loguetown",
+          "purple_oasis",
+          "lantern_landing",
+          "buggys_beachhead",
+          "friendship_villa"
+        ],
+        "searchTimeMs": 15.227,
+        "totalChests": 140,
+        "totalTimeUsed": 159,
+        "opportunityCost": 135.22,
+        "pathLength": 5,
+        "nodesExpanded": 12,
+        "nodesGenerated": 47,
+        "nodesPruned": 16,
+        "maxFrontierSize": 35,
+        "effectiveBranchingFactor": 1.492,
+        "avgBranchingFactor": 3.917,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      }
+    ],
+    "extreme_long_storm": [
+      {
+        "algorithm": "bfs",
+        "found": true,
+        "optimalPath": [
+          "plunder_port",
+          "loguetown",
+          "purple_oasis",
+          "lantern_landing",
+          "buggys_beachhead",
+          "lil_uzis_stronghold",
+          "the_tigers_eye",
+          "cursed_cavern"
+        ],
+        "searchTimeMs": 5.688,
+        "totalChests": 216,
+        "totalTimeUsed": 275,
+        "opportunityCost": 251.04,
+        "pathLength": 8,
+        "nodesExpanded": 1152,
+        "nodesGenerated": 1152,
+        "nodesPruned": 2548,
+        "maxFrontierSize": 507,
+        "effectiveBranchingFactor": 2.55,
+        "avgBranchingFactor": 1,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "dfs",
+        "found": true,
+        "optimalPath": [
+          "plunder_port",
+          "loguetown",
+          "purple_oasis",
+          "lantern_landing",
+          "buggys_beachhead",
+          "lil_uzis_stronghold",
+          "the_tigers_eye",
+          "cursed_cavern"
+        ],
+        "searchTimeMs": 11.073,
+        "totalChests": 216,
+        "totalTimeUsed": 275,
+        "opportunityCost": 251.04,
+        "pathLength": 8,
+        "nodesExpanded": 1300,
+        "nodesGenerated": 1300,
+        "nodesPruned": 2927,
+        "maxFrontierSize": 17,
+        "effectiveBranchingFactor": 2.599,
+        "avgBranchingFactor": 1,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "ucs",
+        "found": true,
+        "optimalPath": [
+          "plunder_port",
+          "loguetown",
+          "purple_oasis",
+          "lantern_landing",
+          "buggys_beachhead",
+          "lil_uzis_stronghold",
+          "the_tigers_eye",
+          "cursed_cavern"
+        ],
+        "searchTimeMs": 11.189,
+        "totalChests": 216,
+        "totalTimeUsed": 275,
+        "opportunityCost": 251.04,
+        "pathLength": 8,
+        "nodesExpanded": 475,
+        "nodesGenerated": 1396,
+        "nodesPruned": 618,
+        "maxFrontierSize": 908,
+        "effectiveBranchingFactor": 2.215,
+        "avgBranchingFactor": 2.939,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "greedy",
+        "found": true,
+        "optimalPath": [
+          "plunder_port",
+          "windmill_village",
+          "arlong_park",
+          "the_chest",
+          "lantern_landing",
+          "purple_oasis"
+        ],
+        "searchTimeMs": 0.374,
+        "totalChests": 153,
+        "totalTimeUsed": 266,
+        "opportunityCost": 314.04,
+        "pathLength": 6,
+        "nodesExpanded": 6,
+        "nodesGenerated": 16,
+        "nodesPruned": 6,
+        "maxFrontierSize": 11,
+        "effectiveBranchingFactor": 1.061,
+        "avgBranchingFactor": 2.667,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "astar",
+        "found": true,
+        "optimalPath": [
+          "plunder_port",
+          "loguetown",
+          "purple_oasis",
+          "lantern_landing",
+          "buggys_beachhead",
+          "lil_uzis_stronghold",
+          "the_tigers_eye",
+          "cursed_cavern"
+        ],
+        "searchTimeMs": 14.702,
+        "totalChests": 216,
+        "totalTimeUsed": 275,
+        "opportunityCost": 251.04,
+        "pathLength": 8,
+        "nodesExpanded": 261,
+        "nodesGenerated": 1018,
+        "nodesPruned": 209,
+        "maxFrontierSize": 750,
+        "effectiveBranchingFactor": 2.009,
+        "avgBranchingFactor": 3.9,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "pirate_astar",
+        "found": true,
+        "optimalPath": [
+          "plunder_port",
+          "loguetown",
+          "purple_oasis",
+          "lantern_landing",
+          "buggys_beachhead",
+          "lil_uzis_stronghold",
+          "the_tigers_eye",
+          "cursed_cavern"
+        ],
+        "searchTimeMs": 7.352,
+        "totalChests": 216,
+        "totalTimeUsed": 275,
+        "opportunityCost": 251.04,
+        "pathLength": 8,
+        "nodesExpanded": 93,
+        "nodesGenerated": 361,
+        "nodesPruned": 78,
+        "maxFrontierSize": 265,
+        "effectiveBranchingFactor": 1.687,
+        "avgBranchingFactor": 3.882,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      }
+    ],
+    "impossible_storm": [
+      {
+        "algorithm": "bfs",
+        "found": false,
+        "optimalPath": [],
+        "searchTimeMs": 0.276,
+        "totalChests": 0,
+        "totalTimeUsed": 0,
+        "opportunityCost": 75.06,
+        "pathLength": 0,
+        "nodesExpanded": 1,
+        "nodesGenerated": 1,
+        "nodesPruned": 4,
+        "maxFrontierSize": 1,
+        "effectiveBranchingFactor": 1,
+        "avgBranchingFactor": 1,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "dfs",
+        "found": false,
+        "optimalPath": [],
+        "searchTimeMs": 0.183,
+        "totalChests": 0,
+        "totalTimeUsed": 0,
+        "opportunityCost": 75.06,
+        "pathLength": 0,
+        "nodesExpanded": 1,
+        "nodesGenerated": 1,
+        "nodesPruned": 4,
+        "maxFrontierSize": 1,
+        "effectiveBranchingFactor": 1,
+        "avgBranchingFactor": 1,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "ucs",
+        "found": false,
+        "optimalPath": [],
+        "searchTimeMs": 0.194,
+        "totalChests": 0,
+        "totalTimeUsed": 0,
+        "opportunityCost": 75.06,
+        "pathLength": 0,
+        "nodesExpanded": 1,
+        "nodesGenerated": 1,
+        "nodesPruned": 4,
+        "maxFrontierSize": 1,
+        "effectiveBranchingFactor": 1,
+        "avgBranchingFactor": 1,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "greedy",
+        "found": false,
+        "optimalPath": [],
+        "searchTimeMs": 0.916,
+        "totalChests": 0,
+        "totalTimeUsed": 0,
+        "opportunityCost": 75.06,
+        "pathLength": 0,
+        "nodesExpanded": 1,
+        "nodesGenerated": 1,
+        "nodesPruned": 4,
+        "maxFrontierSize": 1,
+        "effectiveBranchingFactor": 1,
+        "avgBranchingFactor": 1,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "astar",
+        "found": false,
+        "optimalPath": [],
+        "searchTimeMs": 0.185,
+        "totalChests": 0,
+        "totalTimeUsed": 0,
+        "opportunityCost": 75.06,
+        "pathLength": 0,
+        "nodesExpanded": 1,
+        "nodesGenerated": 1,
+        "nodesPruned": 4,
+        "maxFrontierSize": 1,
+        "effectiveBranchingFactor": 1,
+        "avgBranchingFactor": 1,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      },
+      {
+        "algorithm": "pirate_astar",
+        "found": false,
+        "optimalPath": [],
+        "searchTimeMs": 0.14,
+        "totalChests": 0,
+        "totalTimeUsed": 0,
+        "opportunityCost": 75.06,
+        "pathLength": 0,
+        "nodesExpanded": 0,
+        "nodesGenerated": 1,
+        "nodesPruned": 1,
+        "maxFrontierSize": 1,
+        "effectiveBranchingFactor": 0,
+        "avgBranchingFactor": 0,
+        "hitExpansionLimit": false,
+        "rhoMax": 1.668
+      }
+    ]
+  },
+  "multiSeedStats": [
+    {
+      "scenarioId": "easy_north",
+      "scenarioName": "Nivel 1 — Fácil (Norte Pirata)",
+      "difficulty": "easy",
+      "numNodes": 8,
+      "maxTime": 95,
+      "algorithm": "bfs",
+      "runs": 15,
+      "optimalRatePct": 100,
+      "hitCapRatePct": 0,
+      "searchTimeMs": {
+        "mean": 0.74,
+        "std": 1.139
+      },
+      "nodesExpanded": {
+        "mean": 8,
+        "std": 0
+      },
+      "nodesPruned": {
+        "mean": 8,
+        "std": 0
+      },
+      "maxFrontierSize": {
+        "mean": 5,
+        "std": 0
+      },
+      "totalChests": {
+        "mean": 77.333,
+        "std": 4.271
+      },
+      "opportunityCost": {
+        "mean": 91.893,
+        "std": 10.761
+      },
+      "effectiveBranchingFactor": {
+        "mean": 4.623,
+        "std": 2.854
+      }
+    },
+    {
+      "scenarioId": "easy_north",
+      "scenarioName": "Nivel 1 — Fácil (Norte Pirata)",
+      "difficulty": "easy",
+      "numNodes": 8,
+      "maxTime": 95,
+      "algorithm": "dfs",
+      "runs": 15,
+      "optimalRatePct": 100,
+      "hitCapRatePct": 0,
+      "searchTimeMs": {
+        "mean": 0.202,
+        "std": 0.164
+      },
+      "nodesExpanded": {
+        "mean": 8,
+        "std": 0
+      },
+      "nodesPruned": {
+        "mean": 8,
+        "std": 0
+      },
+      "maxFrontierSize": {
+        "mean": 5,
+        "std": 0
+      },
+      "totalChests": {
+        "mean": 77.333,
+        "std": 4.271
+      },
+      "opportunityCost": {
+        "mean": 91.893,
+        "std": 10.761
+      },
+      "effectiveBranchingFactor": {
+        "mean": 4.623,
+        "std": 2.854
+      }
+    },
+    {
+      "scenarioId": "easy_north",
+      "scenarioName": "Nivel 1 — Fácil (Norte Pirata)",
+      "difficulty": "easy",
+      "numNodes": 8,
+      "maxTime": 95,
+      "algorithm": "ucs",
+      "runs": 15,
+      "optimalRatePct": 100,
+      "hitCapRatePct": 0,
+      "searchTimeMs": {
+        "mean": 0.879,
+        "std": 2.302
+      },
+      "nodesExpanded": {
+        "mean": 7.933,
+        "std": 0.258
+      },
+      "nodesPruned": {
+        "mean": 8,
+        "std": 0
+      },
+      "maxFrontierSize": {
+        "mean": 8,
+        "std": 0
+      },
+      "totalChests": {
+        "mean": 77.333,
+        "std": 4.271
+      },
+      "opportunityCost": {
+        "mean": 91.893,
+        "std": 10.761
+      },
+      "effectiveBranchingFactor": {
+        "mean": 4.611,
+        "std": 2.864
+      }
+    },
+    {
+      "scenarioId": "easy_north",
+      "scenarioName": "Nivel 1 — Fácil (Norte Pirata)",
+      "difficulty": "easy",
+      "numNodes": 8,
+      "maxTime": 95,
+      "algorithm": "greedy",
+      "runs": 15,
+      "optimalRatePct": 33.3,
+      "hitCapRatePct": 0,
+      "searchTimeMs": {
+        "mean": 0.453,
+        "std": 0.442
+      },
+      "nodesExpanded": {
+        "mean": 2.467,
+        "std": 0.516
+      },
+      "nodesPruned": {
+        "mean": 1.533,
+        "std": 0.516
+      },
+      "maxFrontierSize": {
+        "mean": 5,
+        "std": 0
+      },
+      "totalChests": {
+        "mean": 68.867,
+        "std": 5.153
+      },
+      "opportunityCost": {
+        "mean": 100.36,
+        "std": 11.569
+      },
+      "effectiveBranchingFactor": {
+        "mean": 1.675,
+        "std": 0.36
+      }
+    },
+    {
+      "scenarioId": "easy_north",
+      "scenarioName": "Nivel 1 — Fácil (Norte Pirata)",
+      "difficulty": "easy",
+      "numNodes": 8,
+      "maxTime": 95,
+      "algorithm": "astar",
+      "runs": 15,
+      "optimalRatePct": 100,
+      "hitCapRatePct": 0,
+      "searchTimeMs": {
+        "mean": 1.826,
+        "std": 2.929
+      },
+      "nodesExpanded": {
+        "mean": 2.667,
+        "std": 0.488
+      },
+      "nodesPruned": {
+        "mean": 1.467,
+        "std": 0.64
+      },
+      "maxFrontierSize": {
+        "mean": 6.667,
+        "std": 0.488
+      },
+      "totalChests": {
+        "mean": 77.333,
+        "std": 4.271
+      },
+      "opportunityCost": {
+        "mean": 91.893,
+        "std": 10.761
+      },
+      "effectiveBranchingFactor": {
+        "mean": 1.648,
+        "std": 0.501
+      }
+    },
+    {
+      "scenarioId": "easy_north",
+      "scenarioName": "Nivel 1 — Fácil (Norte Pirata)",
+      "difficulty": "easy",
+      "numNodes": 8,
+      "maxTime": 95,
+      "algorithm": "pirate_astar",
+      "runs": 15,
+      "optimalRatePct": 100,
+      "hitCapRatePct": 0,
+      "searchTimeMs": {
+        "mean": 0.813,
+        "std": 1.2
+      },
+      "nodesExpanded": {
+        "mean": 2.667,
+        "std": 0.488
+      },
+      "nodesPruned": {
+        "mean": 1.467,
+        "std": 0.64
+      },
+      "maxFrontierSize": {
+        "mean": 6.667,
+        "std": 0.488
+      },
+      "totalChests": {
+        "mean": 77.333,
+        "std": 4.271
+      },
+      "opportunityCost": {
+        "mean": 91.893,
+        "std": 10.761
+      },
+      "effectiveBranchingFactor": {
+        "mean": 1.648,
+        "std": 0.501
+      }
+    },
+    {
+      "scenarioId": "medium_coast",
+      "scenarioName": "Nivel 2 — Medio (Ruta Costera y Centro)",
+      "difficulty": "medium",
+      "numNodes": 12,
+      "maxTime": 135,
+      "algorithm": "bfs",
+      "runs": 15,
+      "optimalRatePct": 100,
+      "hitCapRatePct": 0,
+      "searchTimeMs": {
+        "mean": 0.849,
+        "std": 0.905
+      },
+      "nodesExpanded": {
+        "mean": 36.533,
+        "std": 1.457
+      },
+      "nodesPruned": {
+        "mean": 82.133,
+        "std": 3.399
+      },
+      "maxFrontierSize": {
+        "mean": 19,
+        "std": 0
+      },
+      "totalChests": {
+        "mean": 111.533,
+        "std": 6.357
+      },
+      "opportunityCost": {
+        "mean": 131.962,
+        "std": 11.259
+      },
+      "effectiveBranchingFactor": {
+        "mean": 4.502,
+        "std": 1.327
+      }
+    },
+    {
+      "scenarioId": "medium_coast",
+      "scenarioName": "Nivel 2 — Medio (Ruta Costera y Centro)",
+      "difficulty": "medium",
+      "numNodes": 12,
+      "maxTime": 135,
+      "algorithm": "dfs",
+      "runs": 15,
+      "optimalRatePct": 100,
+      "hitCapRatePct": 0,
+      "searchTimeMs": {
+        "mean": 0.619,
+        "std": 0.573
+      },
+      "nodesExpanded": {
+        "mean": 38.6,
+        "std": 1.957
+      },
+      "nodesPruned": {
+        "mean": 87.8,
+        "std": 5.046
+      },
+      "maxFrontierSize": {
+        "mean": 9.133,
+        "std": 0.352
+      },
+      "totalChests": {
+        "mean": 111.533,
+        "std": 6.357
+      },
+      "opportunityCost": {
+        "mean": 131.962,
+        "std": 11.259
+      },
+      "effectiveBranchingFactor": {
+        "mean": 4.626,
+        "std": 1.379
+      }
+    },
+    {
+      "scenarioId": "medium_coast",
+      "scenarioName": "Nivel 2 — Medio (Ruta Costera y Centro)",
+      "difficulty": "medium",
+      "numNodes": 12,
+      "maxTime": 135,
+      "algorithm": "ucs",
+      "runs": 15,
+      "optimalRatePct": 100,
+      "hitCapRatePct": 0,
+      "searchTimeMs": {
+        "mean": 1.06,
+        "std": 1.221
+      },
+      "nodesExpanded": {
+        "mean": 30.733,
+        "std": 2.154
+      },
+      "nodesPruned": {
+        "mean": 63.467,
+        "std": 6.209
+      },
+      "maxFrontierSize": {
+        "mean": 36.533,
+        "std": 1.457
+      },
+      "totalChests": {
+        "mean": 111.533,
+        "std": 6.357
+      },
+      "opportunityCost": {
+        "mean": 131.962,
+        "std": 11.259
+      },
+      "effectiveBranchingFactor": {
+        "mean": 4.115,
+        "std": 1.153
+      }
+    },
+    {
+      "scenarioId": "medium_coast",
+      "scenarioName": "Nivel 2 — Medio (Ruta Costera y Centro)",
+      "difficulty": "medium",
+      "numNodes": 12,
+      "maxTime": 135,
+      "algorithm": "greedy",
+      "runs": 15,
+      "optimalRatePct": 0,
+      "hitCapRatePct": 0,
+      "searchTimeMs": {
+        "mean": 1.389,
+        "std": 3.918
+      },
+      "nodesExpanded": {
+        "mean": 3,
+        "std": 0
+      },
+      "nodesPruned": {
+        "mean": 3.533,
+        "std": 0.915
+      },
+      "maxFrontierSize": {
+        "mean": 8.4,
+        "std": 0.986
+      },
+      "totalChests": {
+        "mean": 97,
+        "std": 8.115
+      },
+      "opportunityCost": {
+        "mean": 146.495,
+        "std": 15.868
+      },
+      "effectiveBranchingFactor": {
+        "mean": 1.303,
+        "std": 0
+      }
+    },
+    {
+      "scenarioId": "medium_coast",
+      "scenarioName": "Nivel 2 — Medio (Ruta Costera y Centro)",
+      "difficulty": "medium",
+      "numNodes": 12,
+      "maxTime": 135,
+      "algorithm": "astar",
+      "runs": 15,
+      "optimalRatePct": 100,
+      "hitCapRatePct": 0,
+      "searchTimeMs": {
+        "mean": 0.433,
+        "std": 0.245
+      },
+      "nodesExpanded": {
+        "mean": 9.133,
+        "std": 0.64
+      },
+      "nodesPruned": {
+        "mean": 3.067,
+        "std": 0.799
+      },
+      "maxFrontierSize": {
+        "mean": 31.2,
+        "std": 1.373
+      },
+      "totalChests": {
+        "mean": 111.533,
+        "std": 6.357
+      },
+      "opportunityCost": {
+        "mean": 131.962,
+        "std": 11.259
+      },
+      "effectiveBranchingFactor": {
+        "mean": 2.193,
+        "std": 0.422
+      }
+    },
+    {
+      "scenarioId": "medium_coast",
+      "scenarioName": "Nivel 2 — Medio (Ruta Costera y Centro)",
+      "difficulty": "medium",
+      "numNodes": 12,
+      "maxTime": 135,
+      "algorithm": "pirate_astar",
+      "runs": 15,
+      "optimalRatePct": 100,
+      "hitCapRatePct": 0,
+      "searchTimeMs": {
+        "mean": 1.312,
+        "std": 2.763
+      },
+      "nodesExpanded": {
+        "mean": 7.8,
+        "std": 1.146
+      },
+      "nodesPruned": {
+        "mean": 2.333,
+        "std": 1.113
+      },
+      "maxFrontierSize": {
+        "mean": 26.867,
+        "std": 4.121
+      },
+      "totalChests": {
+        "mean": 111.533,
+        "std": 6.357
+      },
+      "opportunityCost": {
+        "mean": 131.962,
+        "std": 11.259
+      },
+      "effectiveBranchingFactor": {
+        "mean": 2.007,
+        "std": 0.392
+      }
+    },
+    {
+      "scenarioId": "hard_full_island",
+      "scenarioName": "Nivel 3 — Difícil (Isla Completa)",
+      "difficulty": "hard",
+      "numNodes": 18,
+      "maxTime": 165,
+      "algorithm": "bfs",
+      "runs": 15,
+      "optimalRatePct": 100,
+      "hitCapRatePct": 0,
+      "searchTimeMs": {
+        "mean": 1.438,
+        "std": 1.94
+      },
+      "nodesExpanded": {
+        "mean": 107.133,
+        "std": 5.37
+      },
+      "nodesPruned": {
+        "mean": 251.933,
+        "std": 14.883
+      },
+      "maxFrontierSize": {
+        "mean": 60.133,
+        "std": 2.066
+      },
+      "totalChests": {
+        "mean": 141.2,
+        "std": 7.533
+      },
+      "opportunityCost": {
+        "mean": 157.439,
+        "std": 13.073
+      },
+      "effectiveBranchingFactor": {
+        "mean": 2.905,
+        "std": 0.041
+      }
+    },
+    {
+      "scenarioId": "hard_full_island",
+      "scenarioName": "Nivel 3 — Difícil (Isla Completa)",
+      "difficulty": "hard",
+      "numNodes": 18,
+      "maxTime": 165,
+      "algorithm": "dfs",
+      "runs": 15,
+      "optimalRatePct": 100,
+      "hitCapRatePct": 0,
+      "searchTimeMs": {
+        "mean": 0.93,
+        "std": 1.468
+      },
+      "nodesExpanded": {
+        "mean": 109.8,
+        "std": 5.003
+      },
+      "nodesPruned": {
+        "mean": 264,
+        "std": 13.898
+      },
+      "maxFrontierSize": {
+        "mean": 10,
+        "std": 0
+      },
+      "totalChests": {
+        "mean": 141.2,
+        "std": 7.533
+      },
+      "opportunityCost": {
+        "mean": 157.439,
+        "std": 13.073
+      },
+      "effectiveBranchingFactor": {
+        "mean": 2.925,
+        "std": 0.038
+      }
+    },
+    {
+      "scenarioId": "hard_full_island",
+      "scenarioName": "Nivel 3 — Difícil (Isla Completa)",
+      "difficulty": "hard",
+      "numNodes": 18,
+      "maxTime": 165,
+      "algorithm": "ucs",
+      "runs": 15,
+      "optimalRatePct": 100,
+      "hitCapRatePct": 0,
+      "searchTimeMs": {
+        "mean": 1.585,
+        "std": 3.557
+      },
+      "nodesExpanded": {
+        "mean": 52.333,
+        "std": 8.482
+      },
+      "nodesPruned": {
+        "mean": 81.4,
+        "std": 23.173
+      },
+      "maxFrontierSize": {
+        "mean": 101.2,
+        "std": 5.797
+      },
+      "totalChests": {
+        "mean": 141.2,
+        "std": 7.533
+      },
+      "opportunityCost": {
+        "mean": 157.439,
+        "std": 13.073
+      },
+      "effectiveBranchingFactor": {
+        "mean": 2.357,
+        "std": 0.112
+      }
+    },
+    {
+      "scenarioId": "hard_full_island",
+      "scenarioName": "Nivel 3 — Difícil (Isla Completa)",
+      "difficulty": "hard",
+      "numNodes": 18,
+      "maxTime": 165,
+      "algorithm": "greedy",
+      "runs": 15,
+      "optimalRatePct": 0,
+      "hitCapRatePct": 0,
+      "searchTimeMs": {
+        "mean": 1.451,
+        "std": 2.949
+      },
+      "nodesExpanded": {
+        "mean": 4.2,
+        "std": 0.414
+      },
+      "nodesPruned": {
+        "mean": 2.8,
+        "std": 1.935
+      },
+      "maxFrontierSize": {
+        "mean": 13,
+        "std": 2.07
+      },
+      "totalChests": {
+        "mean": 113,
+        "std": 11.282
+      },
+      "opportunityCost": {
+        "mean": 185.639,
+        "std": 17.607
+      },
+      "effectiveBranchingFactor": {
+        "mean": 1.139,
+        "std": 0.025
+      }
+    },
+    {
+      "scenarioId": "hard_full_island",
+      "scenarioName": "Nivel 3 — Difícil (Isla Completa)",
+      "difficulty": "hard",
+      "numNodes": 18,
+      "maxTime": 165,
+      "algorithm": "astar",
+      "runs": 15,
+      "optimalRatePct": 100,
+      "hitCapRatePct": 0,
+      "searchTimeMs": {
+        "mean": 1.385,
+        "std": 1.947
+      },
+      "nodesExpanded": {
+        "mean": 26.067,
+        "std": 1.486
+      },
+      "nodesPruned": {
+        "mean": 17.133,
+        "std": 2.615
+      },
+      "maxFrontierSize": {
+        "mean": 80.8,
+        "std": 5.031
+      },
+      "totalChests": {
+        "mean": 141.2,
+        "std": 7.533
+      },
+      "opportunityCost": {
+        "mean": 157.439,
+        "std": 13.073
+      },
+      "effectiveBranchingFactor": {
+        "mean": 1.915,
+        "std": 0.034
+      }
+    },
+    {
+      "scenarioId": "hard_full_island",
+      "scenarioName": "Nivel 3 — Difícil (Isla Completa)",
+      "difficulty": "hard",
+      "numNodes": 18,
+      "maxTime": 165,
+      "algorithm": "pirate_astar",
+      "runs": 15,
+      "optimalRatePct": 100,
+      "hitCapRatePct": 0,
+      "searchTimeMs": {
+        "mean": 0.975,
+        "std": 1.268
+      },
+      "nodesExpanded": {
+        "mean": 12.467,
+        "std": 2.295
+      },
+      "nodesPruned": {
+        "mean": 13.6,
+        "std": 3.621
+      },
+      "maxFrontierSize": {
+        "mean": 37.4,
+        "std": 6.057
+      },
+      "totalChests": {
+        "mean": 141.2,
+        "std": 7.533
+      },
+      "opportunityCost": {
+        "mean": 157.439,
+        "std": 13.073
+      },
+      "effectiveBranchingFactor": {
+        "mean": 1.505,
+        "std": 0.097
+      }
+    },
+    {
+      "scenarioId": "extreme_long_storm",
+      "scenarioName": "Nivel 4 — Extremo (Tormenta Extendida)",
+      "difficulty": "extreme",
+      "numNodes": 18,
+      "maxTime": 280,
+      "algorithm": "bfs",
+      "runs": 15,
+      "optimalRatePct": 100,
+      "hitCapRatePct": 0,
+      "searchTimeMs": {
+        "mean": 4.189,
+        "std": 3.032
+      },
+      "nodesExpanded": {
+        "mean": 1172.733,
+        "std": 59.423
+      },
+      "nodesPruned": {
+        "mean": 2595.533,
+        "std": 126.35
+      },
+      "maxFrontierSize": {
+        "mean": 509.933,
+        "std": 24.552
+      },
+      "totalChests": {
+        "mean": 220.133,
+        "std": 11.23
+      },
+      "opportunityCost": {
+        "mean": 286.648,
+        "std": 20.963
+      },
+      "effectiveBranchingFactor": {
+        "mean": 2.589,
+        "std": 0.122
+      }
+    },
+    {
+      "scenarioId": "extreme_long_storm",
+      "scenarioName": "Nivel 4 — Extremo (Tormenta Extendida)",
+      "difficulty": "extreme",
+      "numNodes": 18,
+      "maxTime": 280,
+      "algorithm": "dfs",
+      "runs": 15,
+      "optimalRatePct": 100,
+      "hitCapRatePct": 0,
+      "searchTimeMs": {
+        "mean": 3.294,
+        "std": 2.134
+      },
+      "nodesExpanded": {
+        "mean": 1296.133,
+        "std": 68.393
+      },
+      "nodesPruned": {
+        "mean": 2914.733,
+        "std": 153.413
+      },
+      "maxFrontierSize": {
+        "mean": 16.933,
+        "std": 0.258
+      },
+      "totalChests": {
+        "mean": 220.133,
+        "std": 11.23
+      },
+      "opportunityCost": {
+        "mean": 286.648,
+        "std": 20.963
+      },
+      "effectiveBranchingFactor": {
+        "mean": 2.63,
+        "std": 0.123
+      }
+    },
+    {
+      "scenarioId": "extreme_long_storm",
+      "scenarioName": "Nivel 4 — Extremo (Tormenta Extendida)",
+      "difficulty": "extreme",
+      "numNodes": 18,
+      "maxTime": 280,
+      "algorithm": "ucs",
+      "runs": 15,
+      "optimalRatePct": 100,
+      "hitCapRatePct": 0,
+      "searchTimeMs": {
+        "mean": 9.148,
+        "std": 8.498
+      },
+      "nodesExpanded": {
+        "mean": 484.2,
+        "std": 59.838
+      },
+      "nodesPruned": {
+        "mean": 628.533,
+        "std": 139.668
+      },
+      "maxFrontierSize": {
+        "mean": 929.267,
+        "std": 57.83
+      },
+      "totalChests": {
+        "mean": 220.133,
+        "std": 11.23
+      },
+      "opportunityCost": {
+        "mean": 286.648,
+        "std": 20.963
+      },
+      "effectiveBranchingFactor": {
+        "mean": 2.245,
+        "std": 0.118
+      }
+    },
+    {
+      "scenarioId": "extreme_long_storm",
+      "scenarioName": "Nivel 4 — Extremo (Tormenta Extendida)",
+      "difficulty": "extreme",
+      "numNodes": 18,
+      "maxTime": 280,
+      "algorithm": "greedy",
+      "runs": 15,
+      "optimalRatePct": 0,
+      "hitCapRatePct": 0,
+      "searchTimeMs": {
+        "mean": 0.65,
+        "std": 0.361
+      },
+      "nodesExpanded": {
+        "mean": 6,
+        "std": 0
+      },
+      "nodesPruned": {
+        "mean": 5.267,
+        "std": 0.704
+      },
+      "maxFrontierSize": {
+        "mean": 13.467,
+        "std": 2.615
+      },
+      "totalChests": {
+        "mean": 170.267,
+        "std": 19.159
+      },
+      "opportunityCost": {
+        "mean": 336.515,
+        "std": 23.179
+      },
+      "effectiveBranchingFactor": {
+        "mean": 1.061,
+        "std": 0
+      }
+    },
+    {
+      "scenarioId": "extreme_long_storm",
+      "scenarioName": "Nivel 4 — Extremo (Tormenta Extendida)",
+      "difficulty": "extreme",
+      "numNodes": 18,
+      "maxTime": 280,
+      "algorithm": "astar",
+      "runs": 15,
+      "optimalRatePct": 100,
+      "hitCapRatePct": 0,
+      "searchTimeMs": {
+        "mean": 5.707,
+        "std": 4.573
+      },
+      "nodesExpanded": {
+        "mean": 258.133,
+        "std": 14.207
+      },
+      "nodesPruned": {
+        "mean": 203.867,
+        "std": 16.379
+      },
+      "maxFrontierSize": {
+        "mean": 743.133,
+        "std": 36.915
+      },
+      "totalChests": {
+        "mean": 220.133,
+        "std": 11.23
+      },
+      "opportunityCost": {
+        "mean": 286.648,
+        "std": 20.963
+      },
+      "effectiveBranchingFactor": {
+        "mean": 2.024,
+        "std": 0.073
+      }
+    },
+    {
+      "scenarioId": "extreme_long_storm",
+      "scenarioName": "Nivel 4 — Extremo (Tormenta Extendida)",
+      "difficulty": "extreme",
+      "numNodes": 18,
+      "maxTime": 280,
+      "algorithm": "pirate_astar",
+      "runs": 15,
+      "optimalRatePct": 100,
+      "hitCapRatePct": 0,
+      "searchTimeMs": {
+        "mean": 6.247,
+        "std": 6.027
+      },
+      "nodesExpanded": {
+        "mean": 83.533,
+        "std": 24.339
+      },
+      "nodesPruned": {
+        "mean": 71.067,
+        "std": 36.474
+      },
+      "maxFrontierSize": {
+        "mean": 233.733,
+        "std": 56.155
+      },
+      "totalChests": {
+        "mean": 220.133,
+        "std": 11.23
+      },
+      "opportunityCost": {
+        "mean": 286.648,
+        "std": 20.963
+      },
+      "effectiveBranchingFactor": {
+        "mean": 1.659,
+        "std": 0.126
+      }
+    }
+  ],
+  "scalabilityData": [
+    {
+      "maxTime": 90,
+      "algorithm": "bfs",
+      "totalChests": 71,
+      "nodesExpanded": 14,
+      "nodesPruned": 41,
+      "searchTimeMs": 0.264,
+      "effectiveBranchingFactor": 3.275,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 90,
+      "algorithm": "dfs",
+      "totalChests": 71,
+      "nodesExpanded": 14,
+      "nodesPruned": 41,
+      "searchTimeMs": 0.614,
+      "effectiveBranchingFactor": 3.275,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 90,
+      "algorithm": "ucs",
+      "totalChests": 71,
+      "nodesExpanded": 9,
+      "nodesPruned": 24,
+      "searchTimeMs": 0.275,
+      "effectiveBranchingFactor": 2.541,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 90,
+      "algorithm": "greedy",
+      "totalChests": 52,
+      "nodesExpanded": 3,
+      "nodesPruned": 3,
+      "searchTimeMs": 0.907,
+      "effectiveBranchingFactor": 1.303,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 90,
+      "algorithm": "astar",
+      "totalChests": 71,
+      "nodesExpanded": 3,
+      "nodesPruned": 4,
+      "searchTimeMs": 0.293,
+      "effectiveBranchingFactor": 1.303,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 90,
+      "algorithm": "pirate_astar",
+      "totalChests": 71,
+      "nodesExpanded": 3,
+      "nodesPruned": 4,
+      "searchTimeMs": 1.185,
+      "effectiveBranchingFactor": 1.303,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 120,
+      "algorithm": "bfs",
+      "totalChests": 105,
+      "nodesExpanded": 32,
+      "nodesPruned": 85,
+      "searchTimeMs": 0.321,
+      "effectiveBranchingFactor": 2.78,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 120,
+      "algorithm": "dfs",
+      "totalChests": 105,
+      "nodesExpanded": 32,
+      "nodesPruned": 85,
+      "searchTimeMs": 0.323,
+      "effectiveBranchingFactor": 2.78,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 120,
+      "algorithm": "ucs",
+      "totalChests": 105,
+      "nodesExpanded": 18,
+      "nodesPruned": 36,
+      "searchTimeMs": 0.284,
+      "effectiveBranchingFactor": 2.216,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 120,
+      "algorithm": "greedy",
+      "totalChests": 78,
+      "nodesExpanded": 3,
+      "nodesPruned": 4,
+      "searchTimeMs": 0.208,
+      "effectiveBranchingFactor": 1.303,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 120,
+      "algorithm": "astar",
+      "totalChests": 105,
+      "nodesExpanded": 8,
+      "nodesPruned": 4,
+      "searchTimeMs": 0.295,
+      "effectiveBranchingFactor": 1.578,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 120,
+      "algorithm": "pirate_astar",
+      "totalChests": 105,
+      "nodesExpanded": 6,
+      "nodesPruned": 7,
+      "searchTimeMs": 0.39,
+      "effectiveBranchingFactor": 1.389,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 150,
+      "algorithm": "bfs",
+      "totalChests": 118,
+      "nodesExpanded": 73,
+      "nodesPruned": 177,
+      "searchTimeMs": 0.721,
+      "effectiveBranchingFactor": 3.798,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 150,
+      "algorithm": "dfs",
+      "totalChests": 118,
+      "nodesExpanded": 76,
+      "nodesPruned": 190,
+      "searchTimeMs": 0.524,
+      "effectiveBranchingFactor": 3.855,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 150,
+      "algorithm": "ucs",
+      "totalChests": 118,
+      "nodesExpanded": 42,
+      "nodesPruned": 81,
+      "searchTimeMs": 0.449,
+      "effectiveBranchingFactor": 3.086,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 150,
+      "algorithm": "greedy",
+      "totalChests": 118,
+      "nodesExpanded": 4,
+      "nodesPruned": 6,
+      "searchTimeMs": 0.26,
+      "effectiveBranchingFactor": 1.151,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 150,
+      "algorithm": "astar",
+      "totalChests": 118,
+      "nodesExpanded": 21,
+      "nodesPruned": 15,
+      "searchTimeMs": 0.359,
+      "effectiveBranchingFactor": 2.357,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 150,
+      "algorithm": "pirate_astar",
+      "totalChests": 118,
+      "nodesExpanded": 12,
+      "nodesPruned": 12,
+      "searchTimeMs": 0.348,
+      "effectiveBranchingFactor": 1.876,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 180,
+      "algorithm": "bfs",
+      "totalChests": 146,
+      "nodesExpanded": 161,
+      "nodesPruned": 380,
+      "searchTimeMs": 0.864,
+      "effectiveBranchingFactor": 2.5,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 180,
+      "algorithm": "dfs",
+      "totalChests": 146,
+      "nodesExpanded": 172,
+      "nodesPruned": 405,
+      "searchTimeMs": 0.932,
+      "effectiveBranchingFactor": 2.538,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 180,
+      "algorithm": "ucs",
+      "totalChests": 146,
+      "nodesExpanded": 76,
+      "nodesPruned": 107,
+      "searchTimeMs": 1.186,
+      "effectiveBranchingFactor": 2.1,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 180,
+      "algorithm": "greedy",
+      "totalChests": 133,
+      "nodesExpanded": 5,
+      "nodesPruned": 6,
+      "searchTimeMs": 0.314,
+      "effectiveBranchingFactor": 1.091,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 180,
+      "algorithm": "astar",
+      "totalChests": 146,
+      "nodesExpanded": 40,
+      "nodesPruned": 25,
+      "searchTimeMs": 0.624,
+      "effectiveBranchingFactor": 1.797,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 180,
+      "algorithm": "pirate_astar",
+      "totalChests": 146,
+      "nodesExpanded": 21,
+      "nodesPruned": 15,
+      "searchTimeMs": 0.732,
+      "effectiveBranchingFactor": 1.524,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 210,
+      "algorithm": "bfs",
+      "totalChests": 168,
+      "nodesExpanded": 317,
+      "nodesPruned": 724,
+      "searchTimeMs": 3.048,
+      "effectiveBranchingFactor": 2.911,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 210,
+      "algorithm": "dfs",
+      "totalChests": 168,
+      "nodesExpanded": 359,
+      "nodesPruned": 820,
+      "searchTimeMs": 4.339,
+      "effectiveBranchingFactor": 2.993,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 210,
+      "algorithm": "ucs",
+      "totalChests": 168,
+      "nodesExpanded": 150,
+      "nodesPruned": 208,
+      "searchTimeMs": 2.153,
+      "effectiveBranchingFactor": 2.46,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 210,
+      "algorithm": "greedy",
+      "totalChests": 125,
+      "nodesExpanded": 5,
+      "nodesPruned": 3,
+      "searchTimeMs": 8.451,
+      "effectiveBranchingFactor": 1.091,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 210,
+      "algorithm": "astar",
+      "totalChests": 168,
+      "nodesExpanded": 73,
+      "nodesPruned": 47,
+      "searchTimeMs": 2.741,
+      "effectiveBranchingFactor": 2.08,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 210,
+      "algorithm": "pirate_astar",
+      "totalChests": 168,
+      "nodesExpanded": 41,
+      "nodesPruned": 39,
+      "searchTimeMs": 0.957,
+      "effectiveBranchingFactor": 1.808,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 240,
+      "algorithm": "bfs",
+      "totalChests": 184,
+      "nodesExpanded": 633,
+      "nodesPruned": 1386,
+      "searchTimeMs": 9.238,
+      "effectiveBranchingFactor": 2.715,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 240,
+      "algorithm": "dfs",
+      "totalChests": 184,
+      "nodesExpanded": 737,
+      "nodesPruned": 1634,
+      "searchTimeMs": 3.694,
+      "effectiveBranchingFactor": 2.792,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 240,
+      "algorithm": "ucs",
+      "totalChests": 184,
+      "nodesExpanded": 297,
+      "nodesPruned": 390,
+      "searchTimeMs": 6.439,
+      "effectiveBranchingFactor": 2.358,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 240,
+      "algorithm": "greedy",
+      "totalChests": 165,
+      "nodesExpanded": 6,
+      "nodesPruned": 3,
+      "searchTimeMs": 0.538,
+      "effectiveBranchingFactor": 1.061,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 240,
+      "algorithm": "astar",
+      "totalChests": 184,
+      "nodesExpanded": 160,
+      "nodesPruned": 134,
+      "searchTimeMs": 8.142,
+      "effectiveBranchingFactor": 2.095,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 240,
+      "algorithm": "pirate_astar",
+      "totalChests": 184,
+      "nodesExpanded": 78,
+      "nodesPruned": 71,
+      "searchTimeMs": 1.98,
+      "effectiveBranchingFactor": 1.818,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 270,
+      "algorithm": "bfs",
+      "totalChests": 205,
+      "nodesExpanded": 1171,
+      "nodesPruned": 2511,
+      "searchTimeMs": 8.27,
+      "effectiveBranchingFactor": 3.038,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 270,
+      "algorithm": "dfs",
+      "totalChests": 205,
+      "nodesExpanded": 1438,
+      "nodesPruned": 3192,
+      "searchTimeMs": 12.938,
+      "effectiveBranchingFactor": 3.153,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 270,
+      "algorithm": "ucs",
+      "totalChests": 205,
+      "nodesExpanded": 512,
+      "nodesPruned": 649,
+      "searchTimeMs": 9.589,
+      "effectiveBranchingFactor": 2.611,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 270,
+      "algorithm": "greedy",
+      "totalChests": 134,
+      "nodesExpanded": 6,
+      "nodesPruned": 5,
+      "searchTimeMs": 0.339,
+      "effectiveBranchingFactor": 1.061,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 270,
+      "algorithm": "astar",
+      "totalChests": 205,
+      "nodesExpanded": 296,
+      "nodesPruned": 259,
+      "searchTimeMs": 6.134,
+      "effectiveBranchingFactor": 2.357,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 270,
+      "algorithm": "pirate_astar",
+      "totalChests": 205,
+      "nodesExpanded": 124,
+      "nodesPruned": 105,
+      "searchTimeMs": 9.418,
+      "effectiveBranchingFactor": 1.994,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 300,
+      "algorithm": "bfs",
+      "totalChests": 230,
+      "nodesExpanded": 2052,
+      "nodesPruned": 4321,
+      "searchTimeMs": 17.081,
+      "effectiveBranchingFactor": 2.791,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 300,
+      "algorithm": "dfs",
+      "totalChests": 230,
+      "nodesExpanded": 2650,
+      "nodesPruned": 5812,
+      "searchTimeMs": 20.853,
+      "effectiveBranchingFactor": 2.903,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 300,
+      "algorithm": "ucs",
+      "totalChests": 230,
+      "nodesExpanded": 790,
+      "nodesPruned": 943,
+      "searchTimeMs": 41.562,
+      "effectiveBranchingFactor": 2.403,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 300,
+      "algorithm": "greedy",
+      "totalChests": 174,
+      "nodesExpanded": 7,
+      "nodesPruned": 5,
+      "searchTimeMs": 6.468,
+      "effectiveBranchingFactor": 1.044,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 300,
+      "algorithm": "astar",
+      "totalChests": 230,
+      "nodesExpanded": 509,
+      "nodesPruned": 506,
+      "searchTimeMs": 33.415,
+      "effectiveBranchingFactor": 2.24,
+      "hitExpansionLimit": false
+    },
+    {
+      "maxTime": 300,
+      "algorithm": "pirate_astar",
+      "totalChests": 230,
+      "nodesExpanded": 143,
+      "nodesPruned": 116,
+      "searchTimeMs": 11.068,
+      "effectiveBranchingFactor": 1.817,
+      "hitExpansionLimit": false
+    }
+  ]
+}
