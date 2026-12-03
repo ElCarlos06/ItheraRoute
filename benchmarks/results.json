@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T06:13:55.842Z",
+  "generatedAt": "2026-12-03T02:11:11.866Z",
   "seeds": [
     101,
     102,
@@ -28,7 +28,7 @@
           "friendship_villa",
           "north_islet"
         ],
-        "searchTimeMs": 3.101,
+        "searchTimeMs": 0.022,
         "totalChests": 75,
         "totalTimeUsed": 82,
         "opportunityCost": 83.46,
@@ -50,7 +50,7 @@
           "friendship_villa",
           "north_islet"
         ],
-        "searchTimeMs": 0.571,
+        "searchTimeMs": 0.022,
         "totalChests": 75,
         "totalTimeUsed": 82,
         "opportunityCost": 83.46,
@@ -72,7 +72,7 @@
           "friendship_villa",
           "north_islet"
         ],
-        "searchTimeMs": 1.423,
+        "searchTimeMs": 0.045,
         "totalChests": 75,
         "totalTimeUsed": 82,
         "opportunityCost": 83.46,
@@ -93,7 +93,7 @@
           "buggys_beachhead",
           "cursed_cavern"
         ],
-        "searchTimeMs": 1.484,
+        "searchTimeMs": 0.026,
         "totalChests": 62,
         "totalTimeUsed": 72,
         "opportunityCost": 96.46,
@@ -115,7 +115,7 @@
           "friendship_villa",
           "north_islet"
         ],
-        "searchTimeMs": 1.459,
+        "searchTimeMs": 0.114,
         "totalChests": 75,
         "totalTimeUsed": 82,
         "opportunityCost": 83.46,
@@ -137,7 +137,7 @@
           "friendship_villa",
           "north_islet"
         ],
-        "searchTimeMs": 0.351,
+        "searchTimeMs": 0.029,
         "totalChests": 75,
         "totalTimeUsed": 82,
         "opportunityCost": 83.46,
@@ -161,7 +161,7 @@
           "buggys_beachhead",
           "friendship_villa"
         ],
-        "searchTimeMs": 0.908,
+        "searchTimeMs": 0.055,
         "totalChests": 109,
         "totalTimeUsed": 108,
         "opportunityCost": 116.18,
@@ -183,7 +183,7 @@
           "buggys_beachhead",
           "friendship_villa"
         ],
-        "searchTimeMs": 0.638,
+        "searchTimeMs": 0.043,
         "totalChests": 109,
         "totalTimeUsed": 108,
         "opportunityCost": 116.18,
@@ -205,7 +205,7 @@
           "buggys_beachhead",
           "friendship_villa"
         ],
-        "searchTimeMs": 4.307,
+        "searchTimeMs": 0.092,
         "totalChests": 109,
         "totalTimeUsed": 108,
         "opportunityCost": 116.18,
@@ -227,7 +227,7 @@
           "cursed_cavern",
           "buggys_beachhead"
         ],
-        "searchTimeMs": 0.571,
+        "searchTimeMs": 0.052,
         "totalChests": 102,
         "totalTimeUsed": 121,
         "opportunityCost": 123.18,
@@ -249,7 +249,7 @@
           "buggys_beachhead",
           "friendship_villa"
         ],
-        "searchTimeMs": 0.459,
+        "searchTimeMs": 0.061,
         "totalChests": 109,
         "totalTimeUsed": 108,
         "opportunityCost": 116.18,
@@ -271,7 +271,7 @@
           "buggys_beachhead",
           "friendship_villa"
         ],
-        "searchTimeMs": 0.73,
+        "searchTimeMs": 0.071,
         "totalChests": 109,
         "totalTimeUsed": 108,
         "opportunityCost": 116.18,
@@ -297,7 +297,7 @@
           "buggys_beachhead",
           "friendship_villa"
         ],
-        "searchTimeMs": 1.096,
+        "searchTimeMs": 0.091,
         "totalChests": 140,
         "totalTimeUsed": 159,
         "opportunityCost": 135.22,
@@ -321,7 +321,7 @@
           "buggys_beachhead",
           "friendship_villa"
         ],
-        "searchTimeMs": 4.079,
+        "searchTimeMs": 0.1,
         "totalChests": 140,
         "totalTimeUsed": 159,
         "opportunityCost": 135.22,
@@ -345,7 +345,7 @@
           "buggys_beachhead",
           "friendship_villa"
         ],
-        "searchTimeMs": 4.889,
+        "searchTimeMs": 0.17,
         "totalChests": 140,
         "totalTimeUsed": 159,
         "opportunityCost": 135.22,
@@ -368,7 +368,7 @@
           "buggys_beachhead",
           "friendship_villa"
         ],
-        "searchTimeMs": 5.128,
+        "searchTimeMs": 0.111,
         "totalChests": 113,
         "totalTimeUsed": 153,
         "opportunityCost": 162.22,
@@ -392,7 +392,7 @@
           "buggys_beachhead",
           "friendship_villa"
         ],
-        "searchTimeMs": 4.108,
+        "searchTimeMs": 0.148,
         "totalChests": 140,
         "totalTimeUsed": 159,
         "opportunityCost": 135.22,
@@ -416,7 +416,7 @@
           "buggys_beachhead",
           "friendship_villa"
         ],
-        "searchTimeMs": 15.227,
+        "searchTimeMs": 0.135,
         "totalChests": 140,
         "totalTimeUsed": 159,
         "opportunityCost": 135.22,
@@ -445,7 +445,7 @@
           "the_tigers_eye",
           "cursed_cavern"
         ],
-        "searchTimeMs": 5.688,
+        "searchTimeMs": 0.405,
         "totalChests": 216,
         "totalTimeUsed": 275,
         "opportunityCost": 251.04,
@@ -472,7 +472,7 @@
           "the_tigers_eye",
           "cursed_cavern"
         ],
-        "searchTimeMs": 11.073,
+        "searchTimeMs": 0.546,
         "totalChests": 216,
         "totalTimeUsed": 275,
         "opportunityCost": 251.04,
@@ -499,7 +499,7 @@
           "the_tigers_eye",
           "cursed_cavern"
         ],
-        "searchTimeMs": 11.189,
+        "searchTimeMs": 1.333,
         "totalChests": 216,
         "totalTimeUsed": 275,
         "opportunityCost": 251.04,
@@ -524,7 +524,7 @@
           "lantern_landing",
           "purple_oasis"
         ],
-        "searchTimeMs": 0.374,
+        "searchTimeMs": 0.114,
         "totalChests": 153,
         "totalTimeUsed": 266,
         "opportunityCost": 314.04,
@@ -551,7 +551,7 @@
           "the_tigers_eye",
           "cursed_cavern"
         ],
-        "searchTimeMs": 14.702,
+        "searchTimeMs": 1.094,
         "totalChests": 216,
         "totalTimeUsed": 275,
         "opportunityCost": 251.04,
@@ -578,7 +578,7 @@
           "the_tigers_eye",
           "cursed_cavern"
         ],
-        "searchTimeMs": 7.352,
+        "searchTimeMs": 1.983,
         "totalChests": 216,
         "totalTimeUsed": 275,
         "opportunityCost": 251.04,
@@ -598,7 +598,7 @@
         "algorithm": "bfs",
         "found": false,
         "optimalPath": [],
-        "searchTimeMs": 0.276,
+        "searchTimeMs": 0.109,
         "totalChests": 0,
         "totalTimeUsed": 0,
         "opportunityCost": 75.06,
@@ -616,7 +616,7 @@
         "algorithm": "dfs",
         "found": false,
         "optimalPath": [],
-        "searchTimeMs": 0.183,
+        "searchTimeMs": 0.089,
         "totalChests": 0,
         "totalTimeUsed": 0,
         "opportunityCost": 75.06,
@@ -634,7 +634,7 @@
         "algorithm": "ucs",
         "found": false,
         "optimalPath": [],
-        "searchTimeMs": 0.194,
+        "searchTimeMs": 0.063,
         "totalChests": 0,
         "totalTimeUsed": 0,
         "opportunityCost": 75.06,
@@ -652,7 +652,7 @@
         "algorithm": "greedy",
         "found": false,
         "optimalPath": [],
-        "searchTimeMs": 0.916,
+        "searchTimeMs": 0.06,
         "totalChests": 0,
         "totalTimeUsed": 0,
         "opportunityCost": 75.06,
@@ -670,7 +670,7 @@
         "algorithm": "astar",
         "found": false,
         "optimalPath": [],
-        "searchTimeMs": 0.185,
+        "searchTimeMs": 0.062,
         "totalChests": 0,
         "totalTimeUsed": 0,
         "opportunityCost": 75.06,
@@ -688,7 +688,7 @@
         "algorithm": "pirate_astar",
         "found": false,
         "optimalPath": [],
-        "searchTimeMs": 0.14,
+        "searchTimeMs": 0.057,
         "totalChests": 0,
         "totalTimeUsed": 0,
         "opportunityCost": 75.06,
@@ -716,8 +716,8 @@
       "optimalRatePct": 100,
       "hitCapRatePct": 0,
       "searchTimeMs": {
-        "mean": 0.74,
-        "std": 1.139
+        "mean": 0.03,
+        "std": 0.012
       },
       "nodesExpanded": {
         "mean": 8,
@@ -755,8 +755,8 @@
       "optimalRatePct": 100,
       "hitCapRatePct": 0,
       "searchTimeMs": {
-        "mean": 0.202,
-        "std": 0.164
+        "mean": 0.03,
+        "std": 0.01
       },
       "nodesExpanded": {
         "mean": 8,
@@ -794,8 +794,8 @@
       "optimalRatePct": 100,
       "hitCapRatePct": 0,
       "searchTimeMs": {
-        "mean": 0.879,
-        "std": 2.302
+        "mean": 0.036,
+        "std": 0.01
       },
       "nodesExpanded": {
         "mean": 7.933,
@@ -833,8 +833,8 @@
       "optimalRatePct": 33.3,
       "hitCapRatePct": 0,
       "searchTimeMs": {
-        "mean": 0.453,
-        "std": 0.442
+        "mean": 0.029,
+        "std": 0.01
       },
       "nodesExpanded": {
         "mean": 2.467,
@@ -872,8 +872,8 @@
       "optimalRatePct": 100,
       "hitCapRatePct": 0,
       "searchTimeMs": {
-        "mean": 1.826,
-        "std": 2.929
+        "mean": 0.029,
+        "std": 0.011
       },
       "nodesExpanded": {
         "mean": 2.667,
@@ -911,8 +911,8 @@
       "optimalRatePct": 100,
       "hitCapRatePct": 0,
       "searchTimeMs": {
-        "mean": 0.813,
-        "std": 1.2
+        "mean": 0.035,
+        "std": 0.016
       },
       "nodesExpanded": {
         "mean": 2.667,
@@ -950,8 +950,8 @@
       "optimalRatePct": 100,
       "hitCapRatePct": 0,
       "searchTimeMs": {
-        "mean": 0.849,
-        "std": 0.905
+        "mean": 0.057,
+        "std": 0.015
       },
       "nodesExpanded": {
         "mean": 36.533,
@@ -989,8 +989,8 @@
       "optimalRatePct": 100,
       "hitCapRatePct": 0,
       "searchTimeMs": {
-        "mean": 0.619,
-        "std": 0.573
+        "mean": 0.058,
+        "std": 0.02
       },
       "nodesExpanded": {
         "mean": 38.6,
@@ -1028,8 +1028,8 @@
       "optimalRatePct": 100,
       "hitCapRatePct": 0,
       "searchTimeMs": {
-        "mean": 1.06,
-        "std": 1.221
+        "mean": 0.073,
+        "std": 0.03
       },
       "nodesExpanded": {
         "mean": 30.733,
@@ -1067,8 +1067,8 @@
       "optimalRatePct": 0,
       "hitCapRatePct": 0,
       "searchTimeMs": {
-        "mean": 1.389,
-        "std": 3.918
+        "mean": 0.043,
+        "std": 0.007
       },
       "nodesExpanded": {
         "mean": 3,
@@ -1106,8 +1106,8 @@
       "optimalRatePct": 100,
       "hitCapRatePct": 0,
       "searchTimeMs": {
-        "mean": 0.433,
-        "std": 0.245
+        "mean": 0.053,
+        "std": 0.016
       },
       "nodesExpanded": {
         "mean": 9.133,
@@ -1145,8 +1145,8 @@
       "optimalRatePct": 100,
       "hitCapRatePct": 0,
       "searchTimeMs": {
-        "mean": 1.312,
-        "std": 2.763
+        "mean": 0.059,
+        "std": 0.013
       },
       "nodesExpanded": {
         "mean": 7.8,
@@ -1184,8 +1184,8 @@
       "optimalRatePct": 100,
       "hitCapRatePct": 0,
       "searchTimeMs": {
-        "mean": 1.438,
-        "std": 1.94
+        "mean": 0.079,
+        "std": 0.008
       },
       "nodesExpanded": {
         "mean": 107.133,
@@ -1223,8 +1223,8 @@
       "optimalRatePct": 100,
       "hitCapRatePct": 0,
       "searchTimeMs": {
-        "mean": 0.93,
-        "std": 1.468
+        "mean": 0.077,
+        "std": 0.002
       },
       "nodesExpanded": {
         "mean": 109.8,
@@ -1262,8 +1262,8 @@
       "optimalRatePct": 100,
       "hitCapRatePct": 0,
       "searchTimeMs": {
-        "mean": 1.585,
-        "std": 3.557
+        "mean": 0.09,
+        "std": 0.008
       },
       "nodesExpanded": {
         "mean": 52.333,
@@ -1301,8 +1301,8 @@
       "optimalRatePct": 0,
       "hitCapRatePct": 0,
       "searchTimeMs": {
-        "mean": 1.451,
-        "std": 2.949
+        "mean": 0.071,
+        "std": 0.006
       },
       "nodesExpanded": {
         "mean": 4.2,
@@ -1340,8 +1340,8 @@
       "optimalRatePct": 100,
       "hitCapRatePct": 0,
       "searchTimeMs": {
-        "mean": 1.385,
-        "std": 1.947
+        "mean": 0.079,
+        "std": 0.006
       },
       "nodesExpanded": {
         "mean": 26.067,
@@ -1379,8 +1379,8 @@
       "optimalRatePct": 100,
       "hitCapRatePct": 0,
       "searchTimeMs": {
-        "mean": 0.975,
-        "std": 1.268
+        "mean": 0.107,
+        "std": 0.018
       },
       "nodesExpanded": {
         "mean": 12.467,
@@ -1418,8 +1418,8 @@
       "optimalRatePct": 100,
       "hitCapRatePct": 0,
       "searchTimeMs": {
-        "mean": 4.189,
-        "std": 3.032
+        "mean": 0.446,
+        "std": 0.05
       },
       "nodesExpanded": {
         "mean": 1172.733,
@@ -1457,8 +1457,8 @@
       "optimalRatePct": 100,
       "hitCapRatePct": 0,
       "searchTimeMs": {
-        "mean": 3.294,
-        "std": 2.134
+        "mean": 0.464,
+        "std": 0.074
       },
       "nodesExpanded": {
         "mean": 1296.133,
@@ -1496,8 +1496,8 @@
       "optimalRatePct": 100,
       "hitCapRatePct": 0,
       "searchTimeMs": {
-        "mean": 9.148,
-        "std": 8.498
+        "mean": 0.573,
+        "std": 0.094
       },
       "nodesExpanded": {
         "mean": 484.2,
@@ -1535,8 +1535,8 @@
       "optimalRatePct": 0,
       "hitCapRatePct": 0,
       "searchTimeMs": {
-        "mean": 0.65,
-        "std": 0.361
+        "mean": 0.091,
+        "std": 0.01
       },
       "nodesExpanded": {
         "mean": 6,
@@ -1574,8 +1574,8 @@
       "optimalRatePct": 100,
       "hitCapRatePct": 0,
       "searchTimeMs": {
-        "mean": 5.707,
-        "std": 4.573
+        "mean": 0.484,
+        "std": 0.052
       },
       "nodesExpanded": {
         "mean": 258.133,
@@ -1613,8 +1613,8 @@
       "optimalRatePct": 100,
       "hitCapRatePct": 0,
       "searchTimeMs": {
-        "mean": 6.247,
-        "std": 6.027
+        "mean": 0.51,
+        "std": 0.127
       },
       "nodesExpanded": {
         "mean": 83.533,
@@ -1649,7 +1649,7 @@
       "totalChests": 71,
       "nodesExpanded": 14,
       "nodesPruned": 41,
-      "searchTimeMs": 0.264,
+      "searchTimeMs": 0.075,
       "effectiveBranchingFactor": 3.275,
       "hitExpansionLimit": false
     },
@@ -1659,7 +1659,7 @@
       "totalChests": 71,
       "nodesExpanded": 14,
       "nodesPruned": 41,
-      "searchTimeMs": 0.614,
+      "searchTimeMs": 0.077,
       "effectiveBranchingFactor": 3.275,
       "hitExpansionLimit": false
     },
@@ -1669,7 +1669,7 @@
       "totalChests": 71,
       "nodesExpanded": 9,
       "nodesPruned": 24,
-      "searchTimeMs": 0.275,
+      "searchTimeMs": 0.082,
       "effectiveBranchingFactor": 2.541,
       "hitExpansionLimit": false
     },
@@ -1679,7 +1679,7 @@
       "totalChests": 52,
       "nodesExpanded": 3,
       "nodesPruned": 3,
-      "searchTimeMs": 0.907,
+      "searchTimeMs": 0.072,
       "effectiveBranchingFactor": 1.303,
       "hitExpansionLimit": false
     },
@@ -1689,7 +1689,7 @@
       "totalChests": 71,
       "nodesExpanded": 3,
       "nodesPruned": 4,
-      "searchTimeMs": 0.293,
+      "searchTimeMs": 0.069,
       "effectiveBranchingFactor": 1.303,
       "hitExpansionLimit": false
     },
@@ -1699,7 +1699,7 @@
       "totalChests": 71,
       "nodesExpanded": 3,
       "nodesPruned": 4,
-      "searchTimeMs": 1.185,
+      "searchTimeMs": 0.069,
       "effectiveBranchingFactor": 1.303,
       "hitExpansionLimit": false
     },
@@ -1709,7 +1709,7 @@
       "totalChests": 105,
       "nodesExpanded": 32,
       "nodesPruned": 85,
-      "searchTimeMs": 0.321,
+      "searchTimeMs": 0.113,
       "effectiveBranchingFactor": 2.78,
       "hitExpansionLimit": false
     },
@@ -1719,7 +1719,7 @@
       "totalChests": 105,
       "nodesExpanded": 32,
       "nodesPruned": 85,
-      "searchTimeMs": 0.323,
+      "searchTimeMs": 0.091,
       "effectiveBranchingFactor": 2.78,
       "hitExpansionLimit": false
     },
@@ -1729,7 +1729,7 @@
       "totalChests": 105,
       "nodesExpanded": 18,
       "nodesPruned": 36,
-      "searchTimeMs": 0.284,
+      "searchTimeMs": 0.134,
       "effectiveBranchingFactor": 2.216,
       "hitExpansionLimit": false
     },
@@ -1739,7 +1739,7 @@
       "totalChests": 78,
       "nodesExpanded": 3,
       "nodesPruned": 4,
-      "searchTimeMs": 0.208,
+      "searchTimeMs": 0.07,
       "effectiveBranchingFactor": 1.303,
       "hitExpansionLimit": false
     },
@@ -1749,7 +1749,7 @@
       "totalChests": 105,
       "nodesExpanded": 8,
       "nodesPruned": 4,
-      "searchTimeMs": 0.295,
+      "searchTimeMs": 0.062,
       "effectiveBranchingFactor": 1.578,
       "hitExpansionLimit": false
     },
@@ -1759,7 +1759,7 @@
       "totalChests": 105,
       "nodesExpanded": 6,
       "nodesPruned": 7,
-      "searchTimeMs": 0.39,
+      "searchTimeMs": 0.07,
       "effectiveBranchingFactor": 1.389,
       "hitExpansionLimit": false
     },
@@ -1769,7 +1769,7 @@
       "totalChests": 118,
       "nodesExpanded": 73,
       "nodesPruned": 177,
-      "searchTimeMs": 0.721,
+      "searchTimeMs": 0.082,
       "effectiveBranchingFactor": 3.798,
       "hitExpansionLimit": false
     },
@@ -1779,7 +1779,7 @@
       "totalChests": 118,
       "nodesExpanded": 76,
       "nodesPruned": 190,
-      "searchTimeMs": 0.524,
+      "searchTimeMs": 0.078,
       "effectiveBranchingFactor": 3.855,
       "hitExpansionLimit": false
     },
@@ -1789,7 +1789,7 @@
       "totalChests": 118,
       "nodesExpanded": 42,
       "nodesPruned": 81,
-      "searchTimeMs": 0.449,
+      "searchTimeMs": 0.083,
       "effectiveBranchingFactor": 3.086,
       "hitExpansionLimit": false
     },
@@ -1799,7 +1799,7 @@
       "totalChests": 118,
       "nodesExpanded": 4,
       "nodesPruned": 6,
-      "searchTimeMs": 0.26,
+      "searchTimeMs": 0.065,
       "effectiveBranchingFactor": 1.151,
       "hitExpansionLimit": false
     },
@@ -1809,7 +1809,7 @@
       "totalChests": 118,
       "nodesExpanded": 21,
       "nodesPruned": 15,
-      "searchTimeMs": 0.359,
+      "searchTimeMs": 0.074,
       "effectiveBranchingFactor": 2.357,
       "hitExpansionLimit": false
     },
@@ -1819,7 +1819,7 @@
       "totalChests": 118,
       "nodesExpanded": 12,
       "nodesPruned": 12,
-      "searchTimeMs": 0.348,
+      "searchTimeMs": 0.085,
       "effectiveBranchingFactor": 1.876,
       "hitExpansionLimit": false
     },
@@ -1829,7 +1829,7 @@
       "totalChests": 146,
       "nodesExpanded": 161,
       "nodesPruned": 380,
-      "searchTimeMs": 0.864,
+      "searchTimeMs": 0.099,
       "effectiveBranchingFactor": 2.5,
       "hitExpansionLimit": false
     },
@@ -1839,7 +1839,7 @@
       "totalChests": 146,
       "nodesExpanded": 172,
       "nodesPruned": 405,
-      "searchTimeMs": 0.932,
+      "searchTimeMs": 0.13,
       "effectiveBranchingFactor": 2.538,
       "hitExpansionLimit": false
     },
@@ -1849,7 +1849,7 @@
       "totalChests": 146,
       "nodesExpanded": 76,
       "nodesPruned": 107,
-      "searchTimeMs": 1.186,
+      "searchTimeMs": 0.171,
       "effectiveBranchingFactor": 2.1,
       "hitExpansionLimit": false
     },
@@ -1859,7 +1859,7 @@
       "totalChests": 133,
       "nodesExpanded": 5,
       "nodesPruned": 6,
-      "searchTimeMs": 0.314,
+      "searchTimeMs": 0.073,
       "effectiveBranchingFactor": 1.091,
       "hitExpansionLimit": false
     },
@@ -1869,7 +1869,7 @@
       "totalChests": 146,
       "nodesExpanded": 40,
       "nodesPruned": 25,
-      "searchTimeMs": 0.624,
+      "searchTimeMs": 0.092,
       "effectiveBranchingFactor": 1.797,
       "hitExpansionLimit": false
     },
@@ -1879,7 +1879,7 @@
       "totalChests": 146,
       "nodesExpanded": 21,
       "nodesPruned": 15,
-      "searchTimeMs": 0.732,
+      "searchTimeMs": 0.121,
       "effectiveBranchingFactor": 1.524,
       "hitExpansionLimit": false
     },
@@ -1889,7 +1889,7 @@
       "totalChests": 168,
       "nodesExpanded": 317,
       "nodesPruned": 724,
-      "searchTimeMs": 3.048,
+      "searchTimeMs": 0.148,
       "effectiveBranchingFactor": 2.911,
       "hitExpansionLimit": false
     },
@@ -1899,7 +1899,7 @@
       "totalChests": 168,
       "nodesExpanded": 359,
       "nodesPruned": 820,
-      "searchTimeMs": 4.339,
+      "searchTimeMs": 0.177,
       "effectiveBranchingFactor": 2.993,
       "hitExpansionLimit": false
     },
@@ -1909,7 +1909,7 @@
       "totalChests": 168,
       "nodesExpanded": 150,
       "nodesPruned": 208,
-      "searchTimeMs": 2.153,
+      "searchTimeMs": 0.177,
       "effectiveBranchingFactor": 2.46,
       "hitExpansionLimit": false
     },
@@ -1919,7 +1919,7 @@
       "totalChests": 125,
       "nodesExpanded": 5,
       "nodesPruned": 3,
-      "searchTimeMs": 8.451,
+      "searchTimeMs": 0.082,
       "effectiveBranchingFactor": 1.091,
       "hitExpansionLimit": false
     },
@@ -1929,7 +1929,7 @@
       "totalChests": 168,
       "nodesExpanded": 73,
       "nodesPruned": 47,
-      "searchTimeMs": 2.741,
+      "searchTimeMs": 0.139,
       "effectiveBranchingFactor": 2.08,
       "hitExpansionLimit": false
     },
@@ -1939,7 +1939,7 @@
       "totalChests": 168,
       "nodesExpanded": 41,
       "nodesPruned": 39,
-      "searchTimeMs": 0.957,
+      "searchTimeMs": 0.229,
       "effectiveBranchingFactor": 1.808,
       "hitExpansionLimit": false
     },
@@ -1949,7 +1949,7 @@
       "totalChests": 184,
       "nodesExpanded": 633,
       "nodesPruned": 1386,
-      "searchTimeMs": 9.238,
+      "searchTimeMs": 0.237,
       "effectiveBranchingFactor": 2.715,
       "hitExpansionLimit": false
     },
@@ -1959,7 +1959,7 @@
       "totalChests": 184,
       "nodesExpanded": 737,
       "nodesPruned": 1634,
-      "searchTimeMs": 3.694,
+      "searchTimeMs": 0.267,
       "effectiveBranchingFactor": 2.792,
       "hitExpansionLimit": false
     },
@@ -1969,7 +1969,7 @@
       "totalChests": 184,
       "nodesExpanded": 297,
       "nodesPruned": 390,
-      "searchTimeMs": 6.439,
+      "searchTimeMs": 0.358,
       "effectiveBranchingFactor": 2.358,
       "hitExpansionLimit": false
     },
@@ -1979,7 +1979,7 @@
       "totalChests": 165,
       "nodesExpanded": 6,
       "nodesPruned": 3,
-      "searchTimeMs": 0.538,
+      "searchTimeMs": 0.089,
       "effectiveBranchingFactor": 1.061,
       "hitExpansionLimit": false
     },
@@ -1989,7 +1989,7 @@
       "totalChests": 184,
       "nodesExpanded": 160,
       "nodesPruned": 134,
-      "searchTimeMs": 8.142,
+      "searchTimeMs": 0.286,
       "effectiveBranchingFactor": 2.095,
       "hitExpansionLimit": false
     },
@@ -1999,7 +1999,7 @@
       "totalChests": 184,
       "nodesExpanded": 78,
       "nodesPruned": 71,
-      "searchTimeMs": 1.98,
+      "searchTimeMs": 0.468,
       "effectiveBranchingFactor": 1.818,
       "hitExpansionLimit": false
     },
@@ -2009,7 +2009,7 @@
       "totalChests": 205,
       "nodesExpanded": 1171,
       "nodesPruned": 2511,
-      "searchTimeMs": 8.27,
+      "searchTimeMs": 0.437,
       "effectiveBranchingFactor": 3.038,
       "hitExpansionLimit": false
     },
@@ -2019,7 +2019,7 @@
       "totalChests": 205,
       "nodesExpanded": 1438,
       "nodesPruned": 3192,
-      "searchTimeMs": 12.938,
+      "searchTimeMs": 0.492,
       "effectiveBranchingFactor": 3.153,
       "hitExpansionLimit": false
     },
@@ -2029,7 +2029,7 @@
       "totalChests": 205,
       "nodesExpanded": 512,
       "nodesPruned": 649,
-      "searchTimeMs": 9.589,
+      "searchTimeMs": 0.701,
       "effectiveBranchingFactor": 2.611,
       "hitExpansionLimit": false
     },
@@ -2039,7 +2039,7 @@
       "totalChests": 134,
       "nodesExpanded": 6,
       "nodesPruned": 5,
-      "searchTimeMs": 0.339,
+      "searchTimeMs": 0.108,
       "effectiveBranchingFactor": 1.061,
       "hitExpansionLimit": false
     },
@@ -2049,7 +2049,7 @@
       "totalChests": 205,
       "nodesExpanded": 296,
       "nodesPruned": 259,
-      "searchTimeMs": 6.134,
+      "searchTimeMs": 0.479,
       "effectiveBranchingFactor": 2.357,
       "hitExpansionLimit": false
     },
@@ -2059,7 +2059,7 @@
       "totalChests": 205,
       "nodesExpanded": 124,
       "nodesPruned": 105,
-      "searchTimeMs": 9.418,
+      "searchTimeMs": 0.649,
       "effectiveBranchingFactor": 1.994,
       "hitExpansionLimit": false
     },
@@ -2069,7 +2069,7 @@
       "totalChests": 230,
       "nodesExpanded": 2052,
       "nodesPruned": 4321,
-      "searchTimeMs": 17.081,
+      "searchTimeMs": 0.703,
       "effectiveBranchingFactor": 2.791,
       "hitExpansionLimit": false
     },
@@ -2079,7 +2079,7 @@
       "totalChests": 230,
       "nodesExpanded": 2650,
       "nodesPruned": 5812,
-      "searchTimeMs": 20.853,
+      "searchTimeMs": 0.851,
       "effectiveBranchingFactor": 2.903,
       "hitExpansionLimit": false
     },
@@ -2089,7 +2089,7 @@
       "totalChests": 230,
       "nodesExpanded": 790,
       "nodesPruned": 943,
-      "searchTimeMs": 41.562,
+      "searchTimeMs": 0.844,
       "effectiveBranchingFactor": 2.403,
       "hitExpansionLimit": false
     },
@@ -2099,7 +2099,7 @@
       "totalChests": 174,
       "nodesExpanded": 7,
       "nodesPruned": 5,
-      "searchTimeMs": 6.468,
+      "searchTimeMs": 0.091,
       "effectiveBranchingFactor": 1.044,
       "hitExpansionLimit": false
     },
@@ -2109,7 +2109,7 @@
       "totalChests": 230,
       "nodesExpanded": 509,
       "nodesPruned": 506,
-      "searchTimeMs": 33.415,
+      "searchTimeMs": 0.878,
       "effectiveBranchingFactor": 2.24,
       "hitExpansionLimit": false
     },
@@ -2119,7 +2119,7 @@
       "totalChests": 230,
       "nodesExpanded": 143,
       "nodesPruned": 116,
-      "searchTimeMs": 11.068,
+      "searchTimeMs": 0.801,
       "effectiveBranchingFactor": 1.817,
       "hitExpansionLimit": false
     }

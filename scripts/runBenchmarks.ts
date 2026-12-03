@@ -1,12 +1,31 @@
 import * as fs from 'fs';
 import * as path from 'path';
 import { BUILTIN_SCENARIOS, perturbScenario } from '../src/engine/scenarios';
-import { runSearch } from '../src/engine/searchAlgorithms';
-import { ALGORITHMS, AlgorithmId } from '../src/engine/types';
+import { runSearch as rawRunSearch } from '../src/engine/searchAlgorithms';
+import { ALGORITHMS, AlgorithmId, Scenario, SearchOptions, SearchResult } from '../src/engine/types';
 
 const ALGO_IDS: AlgorithmId[] = ALGORITHMS.map((a) => a.id);
 const SEEDS = Array.from({ length: 15 }, (_, i) => 101 + i);
 const MAX_EXPANSIONS = 60000;
+const TIMED_REPS = 5;
+
+/**
+ * Ejecuta la búsqueda TIMED_REPS veces y devuelve el resultado con la MEDIANA del
+ * tiempo (las métricas estructurales son deterministas). Reduce ruido de JIT/GC.
+ */
+function runSearch(sc: Scenario, algo: AlgorithmId, opts: SearchOptions): SearchResult {
+  const runs: SearchResult[] = [];
+  for (let i = 0; i < TIMED_REPS; i++) runs.push(rawRunSearch(sc, algo, opts));
+  runs.sort((a, b) => a.metrics.searchTimeMs - b.metrics.searchTimeMs);
+  return runs[Math.floor(runs.length / 2)];
+}
+
+// Calentamiento JIT de V8: todos los escenarios x algoritmos antes de medir
+for (let w = 0; w < 3; w++) {
+  for (const sc of BUILTIN_SCENARIOS) {
+    for (const algo of ALGO_IDS) rawRunSearch(sc, algo, { recordTrace: false, maxExpansions: MAX_EXPANSIONS });
+  }
+}
 
 interface StatSummary {
   mean: number;
