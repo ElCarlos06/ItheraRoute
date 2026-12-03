@@ -92,7 +92,7 @@ export default function App() {
     const traceRes = runSearch(activeScenario, selectedAlgo, {
       recordTrace: true,
       maxExpansions: 60000,
-      maxTraceEvents: 4500,
+      maxTraceEvents: 20000,
     });
     traceRes.metrics.searchTimeMs = pureRes.metrics.searchTimeMs;
 
@@ -135,21 +135,23 @@ export default function App() {
     const timer = window.setInterval(() => {
       const now = performance.now();
       setAnimationElapsedMs(animAccumRef.current + (now - animStartRef.current));
-      setCurrentStepIdx((prev) => {
-        const next = Math.min(totalSteps - 1, prev + stepStride);
-        if (next >= totalSteps - 1) {
-          animAccumRef.current += performance.now() - animStartRef.current;
-          setIsPlaying(false);
-        }
-        return next;
-      });
+      setCurrentStepIdx((prev) => Math.min(totalSteps - 1, prev + stepStride));
     }, intervalMs);
 
+    // El tiempo de animación se acumula UNA sola vez, en el cleanup del efecto.
     return () => {
       animAccumRef.current += performance.now() - animStartRef.current;
+      setAnimationElapsedMs(animAccumRef.current);
       window.clearInterval(timer);
     };
   }, [isPlaying, result, speedStepsPerSec]);
+
+  // Detiene la reproducción al llegar al último paso (fuera del updater de estado)
+  useEffect(() => {
+    if (isPlaying && result && currentStepIdx >= result.trace.length - 1) {
+      setIsPlaying(false);
+    }
+  }, [isPlaying, result, currentStepIdx]);
 
   const togglePlay = () => {
     if (!result || result.trace.length === 0) {

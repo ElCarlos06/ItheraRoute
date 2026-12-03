@@ -93,7 +93,8 @@ export function runSearch(
     prunedCount: number,
     reason?: string
   ) => {
-    if (!recordTrace || trace.length >= maxTraceEvents) return;
+    // El evento 'goal' siempre se registra, aunque se alcance el tope de traza
+    if (!recordTrace || (trace.length >= maxTraceEvents && type !== 'goal')) return;
     trace.push({
       step: traceStep++,
       type,

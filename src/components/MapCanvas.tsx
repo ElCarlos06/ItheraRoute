@@ -225,6 +225,18 @@ export const MapCanvas: React.FC<MapCanvasProps> = ({
         ctx.restore();
       }
 
+      // Aro rojo persistente si alguna rama hacia este POI fue podada (aunque ya esté expandido)
+      if (prunedNodes.has(node.id) && !isActive && !isOnFinal) {
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(x, y, 21, 0, Math.PI * 2);
+        ctx.strokeStyle = '#f43f5e';
+        ctx.lineWidth = 2.5;
+        ctx.setLineDash([3, 3]);
+        ctx.stroke();
+        ctx.restore();
+      }
+
       // Main POI circle
       const radius = isStart || isOnFinal ? 18 : 15;
       ctx.save();

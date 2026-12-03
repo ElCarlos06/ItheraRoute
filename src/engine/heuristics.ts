@@ -17,7 +17,7 @@ export interface GraphContext {
 
 export function buildGraphContext(scenario: Scenario): GraphContext {
   const n = scenario.nodes.length;
-  const nodes = scenario.nodes.map((node, i) => ({ ...node, index: i }));
+  const nodes: POINode[] = scenario.nodes.map((node, i) => ({ ...node, index: i }));
   const nodeById = new Map<string, POINode>();
   nodes.forEach((nd) => nodeById.set(nd.id, nd));
 
